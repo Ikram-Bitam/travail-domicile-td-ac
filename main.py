@@ -166,9 +166,9 @@ tsp_example = reduce_HC_to_TSP(HC_example)
 #   Lancer les deux exercices
 # ---------------------------------------------------------
 
-print("\n==============================")
+
 print(" Résultats – Exercice 4 (Recuit simulé)")
-print("==============================")
+
 
 best_tour, best_length = simulated_annealing()
 print("Meilleure tournée (index) :", best_tour)
@@ -176,9 +176,9 @@ print("Tournée (wilayas) :", [wilayas[i] for i in best_tour])
 print("Longueur totale :", best_length)
 
 
-print("\n===============================================")
+
 print(" Résultats – Exercice 5 (Réduction HC → TSP)")
-print("===============================================")
+
 
 print("Matrice HC :")
 for row in HC_example:
